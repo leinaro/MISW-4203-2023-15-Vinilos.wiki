@@ -44,3 +44,19 @@ Git flow
 | R13 Crear pull request | Colaboración | Se deben asignar también revisores a las tareas, la tarea se debe completar con el tiempo suficiente para permitir la revisión y mejora de la tarea. |
 | R14 Fechas de entrega| Colaboración | EL 40% de la tareas asignadas deben estar completas para el miercoles de cada semana | 
 
+
+# Inception
+
+* [Inception](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Inception)
+
+# Sprint 1
+
+* [Sprint 1](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Sprint-1)
+
+# Sprint 2
+
+* [Sprint 2](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Sprint-2)
+
+# Sprint 3
+
+* [Sprint 3](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Sprint-3)
