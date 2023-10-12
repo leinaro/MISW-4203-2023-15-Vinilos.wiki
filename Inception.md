@@ -1,4 +1,4 @@
-# Vinilos
+# Proyecto Vinilos
 
 ## Sobre el equipo
 
