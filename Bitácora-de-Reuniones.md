@@ -1,0 +1,105 @@
+# Bitacora 14 de octubre de 2023
+
+**Fecha:** 14 de octubre de 2023
+
+**Hora: **07:00 p.m. - 08:00 p.m.
+
+**Lugar:** Slack
+
+**Asistentes:**
+Andres Soler (a.solerf@uniandes.edu.co), 
+Dario Rios (jd.rios2@uniandes.edu.co), 
+Emmanuel Rodriguez (e.rodriguezz@uniandes.edu.co), 
+Ines Rojas (ia.rojas2@uniandes.edu.co)
+
+**Agenda:**
+
+- Revisar progreso tareas.
+
+Desarrollo de la Reunión:
+
+1. Revisar progreso tareas.
+
+Cada integrante mostró sus avances de las tareas y se definieron algunas correcciones.
+
+**Decisiones Tomadas:**
+
+Andrés mencionó que faltaba una de las pantallas definidas e Inés Rojas va a corregir algunas cosas del diseño
+
+**Tareas Pendientes:**
+
+Inés Rojas: Agregará la pantalla de crear album que hace falta. Consultar por que la asignación de grupos aún no aparece para subir entregables.
+
+**Próxima Reunión:**
+
+Fecha: 16 de octubre de 2023
+Hora: 7:00 p.m.
+Lugar: Slack
+Temas a tratar: Dar inicio a segunda semana.
+
+**Cierre de la Reunión:**
+
+La reunión concluyó a las 10:00 a.m. 
+
+**Evidencia de la reunión:**
+<img width="587" alt="Screenshot 2023-10-15 at 8 16 19 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/4025aaab-3222-4dc2-bd8f-8fac799b11b2">
+
+# Bitacora 11 de octubre de 2023
+
+**Fecha:** 11 de octubre de 2023
+
+**Hora: **07:00 p.m. - 08:00 p.m.
+
+**Lugar:** Slack
+
+**Asistentes:**
+Andres Soler (a.solerf@uniandes.edu.co), 
+Dario Rios (jd.rios2@uniandes.edu.co), 
+Emmanuel Rodriguez (e.rodriguezz@uniandes.edu.co), 
+Ines Rojas (ia.rojas2@uniandes.edu.co)
+
+**Agenda:**
+
+- Sincronizar equipo para trabajar este ciclo.
+- Definir horarios.
+- Definir reglas de trabajo y primeras tareas.
+
+Desarrollo de la Reunión:
+
+1. Sincronizar equipo para trabajar este ciclo.
+
+El equipo definió que continuamos trabajando los mismos integrantes del ciclo anterior y trabajaremos en las dos materias del ciclo.
+
+2. Definir horarios.
+
+Se definieron reuniones obligatorias lunes y miercoles a las 7 pm y sabados opcionales a las 9 am cuando sea neceario. 
+
+3. Definir reglas de trabajo y primeras tareas.
+
+Entre todos se definieron las reglas de trabajo que se agregarán en la wiki, trabajaremos ocn scrum y gitflow, y se discutieron las primeras tareas del curso.
+
+**Decisiones Tomadas:**
+
+Las siguientes tareas se asignaron a cada uno de los integrantes:
+- Andres Soler: Creará el proyecto en figma para que todos puedan empezar a agregar diseños. Agregar diseño en figma (Listar Artistas y detalle Artista)
+- Inés Rojas: Creará el repo, wiki y board en github. Agregar diseño en figma (Barra navegación y estructura base)
+- Dario Rios: Agregará las tareas al board. Agregar diseño en figma (Lista album y detalle album)
+- Emmanuel Rodriguez: Agregar diseño en figma (Lista coleccionista y detalle Coleccionista)
+
+**Tareas Pendientes:**
+
+Ninguna.
+
+**Próxima Reunión:**
+
+Fecha: 14 de octubre de 2023
+Hora: 9:00 a.m.
+Lugar: Slack
+Temas a tratar: Seguimiento del progreso de las tareas de la semana.
+
+**Cierre de la Reunión:**
+
+La reunión concluyó a las 8:15 p.m. 
+
+**Evidencia de la reunión:**
+<img width="695" alt="Screenshot 2023-10-15 at 7 25 22 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/d399a8a5-4482-4018-848f-7b35fdf06890">
