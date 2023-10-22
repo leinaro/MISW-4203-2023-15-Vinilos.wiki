@@ -7,10 +7,12 @@
 
 **Asistentes:**
 
-> Andres Soler (a.solerf@uniandes.edu.co), 
-> Dario Rios (jd.rios2@uniandes.edu.co), 
-> Emmanuel Rodriguez (e.rodriguezz@uniandes.edu.co), 
-> Ines Rojas (ia.rojas2@uniandes.edu.co)
+|participante|correo|
+|-|-|
+ |Andres Soler| (a.solerf@uniandes.edu.co)|
+ |Dario Rios| (jd.rios2@uniandes.edu.co)|
+ |Emmanuel Rodriguez| (e.rodriguezz@uniandes.edu.co)|
+ |Ines Rojas| (ia.rojas2@uniandes.edu.co)|
 
 **Agenda:**
 
@@ -54,10 +56,12 @@ La reunión concluyó a las 8:00 PM
 
 **Asistentes:**
 
-> Andres Soler (a.solerf@uniandes.edu.co), 
-> Dario Rios (jd.rios2@uniandes.edu.co), 
-> Emmanuel Rodriguez (e.rodriguezz@uniandes.edu.co), 
-> Ines Rojas (ia.rojas2@uniandes.edu.co)
+|participante|correo|
+|-|-|
+ |Andres Soler| (a.solerf@uniandes.edu.co)|
+ |Dario Rios| (jd.rios2@uniandes.edu.co)|
+ |Emmanuel Rodriguez| (e.rodriguezz@uniandes.edu.co)|
+ |Ines Rojas| (ia.rojas2@uniandes.edu.co)|
 
 **Agenda:**
 
@@ -101,10 +105,12 @@ La reunión concluyó a las 10:00 a.m.
 
 **Asistentes:**
 
-> Andres Soler (a.solerf@uniandes.edu.co), 
-> Dario Rios (jd.rios2@uniandes.edu.co), 
-> Emmanuel Rodriguez (e.rodriguezz@uniandes.edu.co), 
-> Ines Rojas (ia.rojas2@uniandes.edu.co)
+|participante|correo|
+|-|-|
+ |Andres Soler| (a.solerf@uniandes.edu.co)|
+ |Dario Rios| (jd.rios2@uniandes.edu.co)|
+ |Emmanuel Rodriguez| (e.rodriguezz@uniandes.edu.co)|
+ |Ines Rojas| (ia.rojas2@uniandes.edu.co)|
 
 **Agenda:**
 
