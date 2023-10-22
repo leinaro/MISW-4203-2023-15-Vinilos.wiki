@@ -6,10 +6,11 @@
 **Lugar:** Slack
 
 **Asistentes:**
-Andres Soler (a.solerf@uniandes.edu.co), 
-Dario Rios (jd.rios2@uniandes.edu.co), 
-Emmanuel Rodriguez (e.rodriguezz@uniandes.edu.co), 
-Ines Rojas (ia.rojas2@uniandes.edu.co)
+
+> Andres Soler (a.solerf@uniandes.edu.co), 
+> Dario Rios (jd.rios2@uniandes.edu.co), 
+> Emmanuel Rodriguez (e.rodriguezz@uniandes.edu.co), 
+> Ines Rojas (ia.rojas2@uniandes.edu.co)
 
 **Agenda:**
 
@@ -38,7 +39,7 @@ Temas a tratar: Dar inicio a segunda semana.
 La reunión concluyó a las 8:00 PM 
 
 **Evidencia de la reunión:**
-
+[Reunion 17_10_2023](https://uniandes-my.sharepoint.com/:v:/g/personal/jd_rios2_uniandes_edu_co/ES3RDcPlofRCr9t4fYm2Y9UBMTxJeB4qEWalyUp9IAdpPw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=e28Jii)
 
 
 
@@ -52,10 +53,11 @@ La reunión concluyó a las 8:00 PM
 **Lugar:** Slack
 
 **Asistentes:**
-Andres Soler (a.solerf@uniandes.edu.co), 
-Dario Rios (jd.rios2@uniandes.edu.co), 
-Emmanuel Rodriguez (e.rodriguezz@uniandes.edu.co), 
-Ines Rojas (ia.rojas2@uniandes.edu.co)
+
+> Andres Soler (a.solerf@uniandes.edu.co), 
+> Dario Rios (jd.rios2@uniandes.edu.co), 
+> Emmanuel Rodriguez (e.rodriguezz@uniandes.edu.co), 
+> Ines Rojas (ia.rojas2@uniandes.edu.co)
 
 **Agenda:**
 
@@ -98,10 +100,11 @@ La reunión concluyó a las 10:00 a.m.
 **Lugar:** Slack
 
 **Asistentes:**
-Andres Soler (a.solerf@uniandes.edu.co), 
-Dario Rios (jd.rios2@uniandes.edu.co), 
-Emmanuel Rodriguez (e.rodriguezz@uniandes.edu.co), 
-Ines Rojas (ia.rojas2@uniandes.edu.co)
+
+> Andres Soler (a.solerf@uniandes.edu.co), 
+> Dario Rios (jd.rios2@uniandes.edu.co), 
+> Emmanuel Rodriguez (e.rodriguezz@uniandes.edu.co), 
+> Ines Rojas (ia.rojas2@uniandes.edu.co)
 
 **Agenda:**
 
