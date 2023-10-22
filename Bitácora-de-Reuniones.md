@@ -1,3 +1,48 @@
+# Bitacora 17 de octubre de 2023
+**Fecha:** 17 de octubre de 2023
+
+**Hora: **07:00 p.m. - 08:00 p.m.
+
+**Lugar:** Slack
+
+**Asistentes:**
+Andres Soler (a.solerf@uniandes.edu.co), 
+Dario Rios (jd.rios2@uniandes.edu.co), 
+Emmanuel Rodriguez (e.rodriguezz@uniandes.edu.co), 
+Ines Rojas (ia.rojas2@uniandes.edu.co)
+
+**Agenda:**
+
+- Revisar progreso tareas.
+
+Desarrollo de la Reunión:
+
+se mostraron los avances en diseño de la aplicación en figma.
+se actualiza el board agregando las Tareas de las 3 HU del Sprint 1
+Las tareas eran individuales y están al día.
+
+**Decisiones Tomadas:**
+Se asignaron las tareas del sprint 1.
+**Tareas Pendientes:**
+No aplica.
+
+**Próxima Reunión:**
+
+Fecha: 23 de octubre de 2023
+Hora: 7:00 p.m.
+Lugar: Slack
+Temas a tratar: Dar inicio a segunda semana.
+
+**Cierre de la Reunión:**
+
+La reunión concluyó a las 8:00 PM 
+
+**Evidencia de la reunión:**
+
+
+
+
+
 # Bitacora 14 de octubre de 2023
 
 **Fecha:** 14 de octubre de 2023
