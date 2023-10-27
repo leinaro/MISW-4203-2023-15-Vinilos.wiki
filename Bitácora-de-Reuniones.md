@@ -1,3 +1,51 @@
+
+# Bitacora 23 de octubre de 2023
+**Fecha:** 23 de octubre de 2023
+
+**Hora: **07:00 p.m. - 08:00 p.m.
+
+**Lugar:** Slack
+
+**Asistentes:**
+
+|participante|correo|
+|-|-|
+ |Andres Soler| (a.solerf@uniandes.edu.co)|
+ |Dario Rios| (jd.rios2@uniandes.edu.co)|
+ |Emmanuel Rodriguez| (e.rodriguezz@uniandes.edu.co)|
+ |Ines Rojas| (ia.rojas2@uniandes.edu.co)|
+
+**Agenda:**
+
+- Revisar progreso tareas.
+
+Desarrollo de la Reunión:
+
+se dio inicio al sprint de desarrollo ya que cada integrante tenía asignadas las historias de usuario en el board.
+
+**Decisiones Tomadas:**
+iniciar tareas de desarrollo y comunicar todo blocker a traves de slack.
+
+**Tareas Pendientes:**
+avanzar las tareas en el board.
+
+**Próxima Reunión:**
+
+Fecha: 30 de octubre de 2023
+Hora: 7:00 p.m.
+Lugar: Slack
+Temas a tratar: Dar inicio a cuarta semana.
+
+**Cierre de la Reunión:**
+
+La reunión concluyó a las 8:00 PM 
+
+**Evidencia de la reunión:**
+[Reunion 23_10_2023](https://uniandes-my.sharepoint.com/:v:/g/personal/jd_rios2_uniandes_edu_co/EUqcNBD_3ZVCpgy1-V8mGVEBGgIEmuuwphi6Vw1jJlJOjQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=MnWjyf)
+
+
+
+
 # Bitacora 17 de octubre de 2023
 **Fecha:** 17 de octubre de 2023
 
@@ -34,7 +82,7 @@ No aplica.
 Fecha: 23 de octubre de 2023
 Hora: 7:00 p.m.
 Lugar: Slack
-Temas a tratar: Dar inicio a segunda semana.
+Temas a tratar: Dar inicio a tercera semana.
 
 **Cierre de la Reunión:**
 
