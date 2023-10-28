@@ -9,6 +9,17 @@
 ||La retrospectiva del inception cumple los criterios solicitados
 
 ## diseño arquitectónico del sistema 
+La arquitectura de Vinilos tiene 3 capas principales.
+- UI: muestra los datos en la interfaz.
+- Domain: simplifica las interacciones de las capas de UI y Data.
+- Data: contiene la logica del negocio y expone los datos de la aplicación.
+![image](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/6ff95363-4094-426d-af7b-cccd138dd03c)
+
+Adicionalmente estamos usando los patrones MVVM para manejar los datos en la interfaz y Repository para mapear los datos desde los diferentes origenes de datos.
+<img width="1094" alt="Screenshot 2023-10-28 at 1 09 07 AM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/c10790dd-15ce-4a7a-8966-3e9ae04f45aa">
+
+
 ## estrategia de pruebas
+
 
 
