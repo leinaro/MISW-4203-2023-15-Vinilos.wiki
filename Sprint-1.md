@@ -8,7 +8,10 @@
 ||Hay evidencia de la reunión de equipo de la semana 3 y 4. Puede ser un acta, una bitácora, un video, etc. | 4
 ||La retrospectiva del inception cumple los criterios solicitados
 
-#Arquitectura
+# Releases:
+- APK Release 1 Semana 3: [Release 1](https://uniandes-my.sharepoint.com/:u:/g/personal/ia_rojas2_uniandes_edu_co/EcGwi9MYNSNIlArAiWZA4CoBiMEO2tUxzP9jySrM0JBZAA?e=gUmjQO)
+
+# Arquitectura
 ## Patrón arquitectónico 
 El proyecto tiene un patron arquitectonico en capas, con 3 capas principales:
 - UI: muestra los datos en la interfaz.
