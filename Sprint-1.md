@@ -42,7 +42,7 @@ La estrategia de pruebas que utilizaremos combina pruebas exploratorias y e2e ma
 
 1. Pruebas E2E automatizadas con Espresso:
 
-- Albunes: 
+- Álbumes: 
   1. Abrir la app y verificar que se cargan albunes.
   2. Hacer click en el boton de crear y verificar que se carga la pantalla de creacion de albun.
   3. Hacer click en crear albun y verificar que se muestra error en los campos vacios.
@@ -66,7 +66,7 @@ La estrategia de pruebas que utilizaremos combina pruebas exploratorias y e2e ma
 
 2. Pruebas manuales:
 
-- Albunes: 
+- Álbumes: 
   1. Abrir la app y verificar que se cargan albunes.
   2. Hacer click en el boton de crear y verificar que se carga la pantalla de creacion de albun.
   3. Hacer click en crear albun y verificar que se muestra error en los campos vacios.
