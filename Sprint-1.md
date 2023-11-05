@@ -43,12 +43,12 @@ La estrategia de pruebas que utilizaremos combina pruebas exploratorias y e2e ma
 1. Pruebas E2E automatizadas con Espresso:
 
 - Álbumes: 
-  1. Abrir la app y verificar que se cargan albunes.
-  2. Hacer click en el boton de crear y verificar que se carga la pantalla de creacion de albun.
-  3. Hacer click en crear albun y verificar que se muestra error en los campos vacios.
-  4. Completar los campos de creación, hacer click en crear albun y verificar el mensaje de creación exitosa.
-  5. Se debe navegar automaticamente a la lista de albunes, y verificar que el nuevo albun se creo exitosamente.
-  6. Ir al detalle del albun creado y verificar que los datos coinciden con los datos ingresados.  
+  1. Abrir la app y verificar que se cargan álbumes.
+  2. Hacer click en el boton de crear y verificar que se carga la pantalla de creacion de álbum.
+  3. Hacer click en crear álbum y verificar que se muestra error en los campos vacios.
+  4. Completar los campos de creación, hacer click en crear álbum y verificar el mensaje de creación exitosa.
+  5. Se debe navegar automaticamente a la lista de álbunes, y verificar que el nuevo álbum se creo exitosamente.
+  6. Ir al detalle del álbum creado y verificar que los datos coinciden con los datos ingresados.  
 - Artistas:
   1. Abrir la app, navegar al tab de artistas y verificar que se cargan los artistas.
   2. Hacer click en el boton de crear y verificar que se carga la pantalla de creacion de artista.
@@ -67,12 +67,12 @@ La estrategia de pruebas que utilizaremos combina pruebas exploratorias y e2e ma
 2. Pruebas manuales:
 
 - Álbumes: 
-  1. Abrir la app y verificar que se cargan albunes.
-  2. Hacer click en el boton de crear y verificar que se carga la pantalla de creacion de albun.
-  3. Hacer click en crear albun y verificar que se muestra error en los campos vacios.
-  4. Completar los campos de creación, hacer click en crear albun y verificar el mensaje de creación exitosa.
-  5. Se debe navegar automaticamente a la lista de albunes, y verificar que el nuevo albun se creo exitosamente.
-  6. Ir al detalle del albun creado y verificar que los datos coinciden con los datos ingresados.  
+  1. Abrir la app y verificar que se cargan álbumes.
+  2. Hacer click en el boton de crear y verificar que se carga la pantalla de creacion de álbum.
+  3. Hacer click en crear álbum y verificar que se muestra error en los campos vacios.
+  4. Completar los campos de creación, hacer click en crear álbum y verificar el mensaje de creación exitosa.
+  5. Se debe navegar automaticamente a la lista de álbumes, y verificar que el nuevo álbum se creo exitosamente.
+  6. Ir al detalle del álbum creado y verificar que los datos coinciden con los datos ingresados.  
 - Artistas:
   1. Abrir la app, navegar al tab de artistas y verificar que se cargan los artistas.
   2. Hacer click en el boton de crear y verificar que se carga la pantalla de creacion de artista.
@@ -90,9 +90,9 @@ La estrategia de pruebas que utilizaremos combina pruebas exploratorias y e2e ma
 - Verificación de diseño y colores:
   1. Verificar que todas las pantallas tengan los colores indicados en Dark mode.
   2. Verificar que todas las pantallas tengan los colores indicados en Light mode.
-  3. Verificar que la pantalla de albunes coincida con el diseño de figma.
-  3. Verificar que la pantalla de detalle albun coincida con el diseño de figma.
-  3. Verificar que la pantalla de crear albun coincida con el diseño de figma.
+  3. Verificar que la pantalla de álbumes coincida con el diseño de figma.
+  3. Verificar que la pantalla de detalle álbum coincida con el diseño de figma.
+  3. Verificar que la pantalla de crear álbum coincida con el diseño de figma.
   4. Verificar que la pantalla de artistas coincida con el diseño de figma.
   4. Verificar que la pantalla de detalle artista coincida con el diseño de figma.
   4. Verificar que la pantalla de crear artista coincida con el diseño de figma.
@@ -102,8 +102,8 @@ La estrategia de pruebas que utilizaremos combina pruebas exploratorias y e2e ma
 - Offline:
   1. Abrir la aplicación sin internet y verificar que el mensaje de sin conexion aparece.
   2. Navegar por la aplicación y verificar que se carguen los datos que estan en la base de datos de la aplicación.
-  3. Navegar al detalle de albun, artista y coleccionista y verificar que se cargan los datos de cache.
-  4. Intentar crear un albun, artista y coleccionista y verificar que un mensaje de error aparece.
+  3. Navegar al detalle de álbum, artista y coleccionista y verificar que se cargan los datos de cache.
+  4. Intentar crear un álbum, artista y coleccionista y verificar que un mensaje de error aparece.
 
 3. Pruebas de estres:
 - Configurar pruebas de estrés, con el Monkey Test de Android, para ejecutar pruebas de estrés aleatorias de la aplicación.
