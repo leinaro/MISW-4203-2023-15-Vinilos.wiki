@@ -22,20 +22,25 @@ El proyecto tiene un patron arquitectonico en capas, con 3 capas principales:
 
 ## Estilos arquitectonico
 - Cliente-Servidor
+
 En la capa de datos estamos utilizando retrofit para consumir los servicios de la API de vinilos.
 
 - Proveedor-Consumidor
+
 Se utiliza para enviar los datos desde el repositorio al viewmodel donde el repositorio es el proveedor y el viewmodel es el consumidor.
 utilizamos flows para emitir los datos. 
 
 - MVVVM
+
 La UI está separado de la capa de datos a traves del viewmodel que es quien consume los datos del repositorio.
 La ui se actualiza cuando el estado de los datos en el viewmodel cambia. 
 
 - Repositorio
+
 Es una fachada que encapsula logica de negocio, llamados a la API y almacenamiento local con Room. 
 
 - DAO
+
 Utilizamos DAOs para abstraer el acceso a la base de datos local, se agregaron los métodos para realizar las operaciones del CRUD.
 
 - Adaptador de servicio
