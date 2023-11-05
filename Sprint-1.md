@@ -1,12 +1,12 @@
 # Checklist entrega
 |check|atributo|valor|
 |--|--|--
-||Se puede acceder al repositorio | 2
-||El APK está disponible en el repositorio | 2
-||La versión a entregar aparece etiquetada como release | 2
-||Todos los estudiantes contribuyen al uso del esquema GitFlow, y el código del release se encuentra en la rama principal | 2
-||Hay evidencia de la reunión de equipo de la semana 3 y 4. Puede ser un acta, una bitácora, un video, etc. | 4
-||La retrospectiva del inception cumple los criterios solicitados
+|X|Se puede acceder al repositorio | 2
+|X|El APK está disponible en el repositorio | 2
+|X|La versión a entregar aparece etiquetada como release | 2
+|X|Todos los estudiantes contribuyen al uso del esquema GitFlow, y el código del release se encuentra en la rama principal | 2
+|X|Hay evidencia de la reunión de equipo de la semana 3 y 4. Puede ser un acta, una bitácora, un video, etc. | 4
+|X|La retrospectiva del inception cumple los criterios solicitados
 
 # Releases:
 - APK Release 1 Semana 3: [Release 1](https://uniandes-my.sharepoint.com/:u:/g/personal/ia_rojas2_uniandes_edu_co/EcGwi9MYNSNIlArAiWZA4CoBiMEO2tUxzP9jySrM0JBZAA?e=gUmjQO)
