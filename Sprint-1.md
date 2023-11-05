@@ -9,6 +9,7 @@
 |X|La retrospectiva del inception cumple los criterios solicitados
 
 # Releases:
+- APK Release 2 Semana 4: [Release 2](https://uniandes-my.sharepoint.com/:u:/g/personal/ia_rojas2_uniandes_edu_co/EWspVSiK7NNPkQNvPsbfEuYBBR3Q8ilkUpgoMNRDOk0KEw?e=lkxZsm)
 - APK Release 1 Semana 3: [Release 1](https://uniandes-my.sharepoint.com/:u:/g/personal/ia_rojas2_uniandes_edu_co/EcGwi9MYNSNIlArAiWZA4CoBiMEO2tUxzP9jySrM0JBZAA?e=gUmjQO)
 
 # Arquitectura
