@@ -35,4 +35,4 @@ Adicionalmente estamos usando los patrones MVVM para manejar los datos en la int
 ![diagrama-de-clases](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/111260034/cf4094d5-b031-4630-88ef-b082afb7d52c)
 
 ## Estrategia de Pruebas
-[Estrategia de pruebas](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Estrategia-de-Pruebas)
+[Estrategia de pruebas](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Estrategia-de-Pruebas#resultados-sprint-1)
