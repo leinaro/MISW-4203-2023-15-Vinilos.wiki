@@ -1,4 +1,51 @@
 
+
+# Bitacora 30 de octubre de 2023
+**Fecha:** 30 de octubre de 2023
+
+**Hora: **07:00 p.m. - 08:00 p.m.
+
+**Lugar:** Slack
+
+**Asistentes:**
+
+|participante|correo|
+|-|-|
+ |Andres Soler| (a.solerf@uniandes.edu.co)|
+ |Dario Rios| (jd.rios2@uniandes.edu.co)|
+ |Emmanuel Rodriguez| (e.rodriguezz@uniandes.edu.co)|
+ |Ines Rojas| (ia.rojas2@uniandes.edu.co)|
+
+**Agenda:**
+
+- Revisar progreso tareas.
+
+Desarrollo de la Reunión:
+
+Se dio seguimiento a las tareas del board, se agregaron tareas para agregar modo offline al proyecto.
+
+**Decisiones Tomadas:**
+release el domingo 5 de noviembre.
+
+**Tareas Pendientes:**
+avanzar las tareas en el board.
+
+**Próxima Reunión:**
+
+Fecha: 6 de noviembre de 2023
+Hora: 7:00 p.m.
+Lugar: Slack
+Temas a tratar: Dar inicio a quinta semana.
+
+**Cierre de la Reunión:**
+
+La reunión concluyó a las 7:30 PM 
+
+**Evidencia de la reunión:**
+[Reunion 30_10_2023](https://uniandes-my.sharepoint.com/:v:/g/personal/ia_rojas2_uniandes_edu_co/EY9TNjzoutxDh3r1ZLvVRR0Bvl_ogPUUG2dWZrI2FDL5JA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=CHjp4k)
+
+
+
 # Bitacora 23 de octubre de 2023
 **Fecha:** 23 de octubre de 2023
 
