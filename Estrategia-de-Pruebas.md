@@ -88,3 +88,6 @@ las pruebas end to end se ejecutaron correctamente para los tareas de la entrega
 
 ![image](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/123895702/a252d384-72c0-43fb-a628-a0da9b6c0916)
 
+video ejecución de pruebas con Espresso
+
+[Pruebas Espresso](https://uniandes-my.sharepoint.com/:v:/g/personal/jd_rios2_uniandes_edu_co/EeMMT_UHEadHs3l3_nmzXKgBr3s62kUkBN4tAUYA0SEyGw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=zqSZtM)
