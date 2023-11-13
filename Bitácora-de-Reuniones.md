@@ -1,4 +1,48 @@
+# Bitacora 7 de Noviembre de 2023
+**Fecha:** 7 de Noviembre de 2023
 
+**Hora: **07:00 p.m. - 08:00 p.m.
+
+**Lugar:** Slack
+
+**Asistentes:**
+
+|participante|correo|
+|-|-|
+ |Andres Soler| (a.solerf@uniandes.edu.co)|
+ |Dario Rios| (jd.rios2@uniandes.edu.co)|
+ |Emmanuel Rodriguez| (e.rodriguezz@uniandes.edu.co)|
+ |Ines Rojas| (ia.rojas2@uniandes.edu.co)|
+
+**Agenda:**
+
+- Cerrar tareas Sprint 1
+- Planning Sprint 2
+- Inicio Sprint 2
+
+Desarrollo de la Reunión:
+
+Se revisó el board y se realizó el planning para el Sprint 2
+
+**Decisiones Tomadas:**
+release el domingo  19 de noviembre.
+
+**Tareas Pendientes:**
+avanzar las tareas en el board.
+
+**Próxima Reunión:**
+
+Fecha: 13 de noviembre de 2023
+Hora: 7:00 p.m.
+Lugar: Slack
+Temas a tratar: Dar inicio a la sexta semana.
+
+**Cierre de la Reunión:**
+
+La reunión concluyó a las 7:30 PM 
+
+**Evidencia de la reunión:**
+[Reunion 07_11_2023](https://uniandes-my.sharepoint.com/personal/ia_rojas2_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fia%5Frojas2%5Funiandes%5Fedu%5Fco%2FDocuments%2FMobile%2Fvideos%2Fsemana%205%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
 
 # Bitacora 30 de octubre de 2023
 **Fecha:** 30 de octubre de 2023
