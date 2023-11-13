@@ -4,6 +4,19 @@
 APK Release 3 Semana 5: [Release 3](https://uniandes-my.sharepoint.com/:u:/g/personal/ia_rojas2_uniandes_edu_co/EZxQtCRE13RAuAy6jtewS3YBTD8EPLJKekciU-dbZKE7xg?e=qJFiWZ)
 
 # Arquitectura
+
+## Diagrama de clases
+
+![diagrama-de-clases](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/111260034/cf4094d5-b031-4630-88ef-b082afb7d52c)
+
+## Diagrama de components
+
+<img width="847" alt="Screenshot 2023-11-13 at 3 13 44 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/aa2eddfe-8d2a-458b-8940-8e4a278d9a76">
+
+## Diagrama de paquetes
+
+<img width="1094" alt="Screenshot 2023-10-28 at 1 09 07 AM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/c10790dd-15ce-4a7a-8966-3e9ae04f45aa">
+
 ## Patrón arquitectónico 
 El proyecto tiene un patron arquitectonico en capas, con 3 capas principales:
 - UI: muestra los datos en la interfaz.
@@ -38,10 +51,7 @@ Utilizamos DAOs para abstraer el acceso a la base de datos local, se agregaron l
 Retrofit encapsula toda la lógica para consumir los endpoints del API y mappear la respuesta a DTOs.
 
 Adicionalmente estamos usando los patrones MVVM para manejar los datos en la interfaz y Repository para mapear los datos desde los diferentes origenes de datos.
-<img width="1094" alt="Screenshot 2023-10-28 at 1 09 07 AM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/c10790dd-15ce-4a7a-8966-3e9ae04f45aa">
 
-## Diagrama de clases
-![diagrama-de-clases](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/111260034/cf4094d5-b031-4630-88ef-b082afb7d52c)
 
-## Estrategia de Pruebas
+# Estrategia de Pruebas
 [Estrategia de pruebas](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Estrategia-de-Pruebas#resultados-sprint-2)
