@@ -1,6 +1,8 @@
 
 # Releases:
 
+APK Release 3 Semana 5: [Release 1](https://uniandes-my.sharepoint.com/:u:/g/personal/ia_rojas2_uniandes_edu_co/EUxV4PX95lpNvSiYk0SeLHMBsKAtbGgf5YKNfLsfRdTX2g?e=Wi86ac)
+
 # Arquitectura
 ## Patrón arquitectónico 
 El proyecto tiene un patron arquitectonico en capas, con 3 capas principales:
