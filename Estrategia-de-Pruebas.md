@@ -1,3 +1,31 @@
+## Aplicación bajo pruebas
+
+* Nombre de la aplicación: Vinilos
+
+### Versión
+* Sprint 1: https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Releases#release-2---semana-4
+* Sprint 2:
+* Sprint 3:
+
+### Descripción
+Aplicación para ver artistas, albunes y coleccionistas.
+
+### Funcionalidades Core
+- Listar Albumes
+- Crear Album
+- Ver detalle album
+- Listar Artistas
+- Crear Artista
+- Ver detalle artista
+- Listas Coleccionistas
+- Agregar album a artista
+- Ver detalle coleccionista
+
+### Arquitectura
+* [Arquitectura Sprint 1](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Sprint-1#arquitectura)
+* [Arquitectura Sprint 2](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Sprint-2#arquitectura)
+* [Arquitectura Sprint 3](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Sprint-3#arquitectura)
+
 ## Estrategia de pruebas
 
 La estrategia de pruebas que utilizaremos combina pruebas exploratorias y e2e manuales, y pruebas e2e automatizadas con Expresso, en conjunto con pruebas de estres automaticas con monkeys, con una distribución de esfuerzo tipo cono de helado. A continuación explicamos a detalle las pruebas a implementar, donde podremos ver que hay mucho más esfuerzo en pruebas manuales:
