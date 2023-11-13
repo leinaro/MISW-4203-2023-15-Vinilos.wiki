@@ -54,3 +54,14 @@ Adicionalmente estamos usando los patrones MVVM para manejar los datos en la int
 
 ## Estrategia de Pruebas
 [Estrategia de pruebas](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Estrategia-de-Pruebas#resultados-sprint-1)
+
+## Retrospectiva Sprint 1
+[URL Miro Sprint 1](https://miro.com/app/board/uXjVMmqv6M0=/)
+
+![image](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/123895702/9c9c7990-172c-4179-a14f-f2c42e8d4f32)
+
+## Compromisos y Acciones
+![image](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/123895702/ff575d5f-0060-4b2e-8603-5e4730d37e66)
+
+
+
