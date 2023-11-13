@@ -26,12 +26,38 @@ Aplicación para ver artistas, albunes y coleccionistas.
 * [Arquitectura Sprint 2](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Sprint-2#arquitectura)
 * [Arquitectura Sprint 3](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Sprint-3#arquitectura)
 
-## Estrategia de pruebas
+### Modelo de GUI
+* [Figma](https://www.figma.com/file/GH6DKndEjJgN9b8UXOnIV5/app-Movil?type=design&node-id=0-1&mode=design&t=qRG7oHxs2Pu5C6xk-0)
+* [Prototipo](https://www.figma.com/proto/GH6DKndEjJgN9b8UXOnIV5/app-Movil?type=design&node-id=1-4&t=NX4rcG3m3lpOHzyh-1&scaling=scale-down&page-id=0%3A1&mode=design)
+<img width="545" alt="Screenshot 2023-11-13 at 3 20 39 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/f9cacc41-fb22-4f39-a48b-48624a7aa68b">
 
-La estrategia de pruebas que utilizaremos combina pruebas exploratorias y e2e manuales, y pruebas e2e automatizadas con Expresso, en conjunto con pruebas de estres automaticas con monkeys, con una distribución de esfuerzo tipo cono de helado. A continuación explicamos a detalle las pruebas a implementar, donde podremos ver que hay mucho más esfuerzo en pruebas manuales:
+## Contexto de la estrategia de pruebas
 
-<img width="288" alt="Screenshot 2023-10-29 at 6 31 50 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/c33a4b64-7343-41e5-a2d3-f307cbc30f8e">
+### Objetivos:
+Diseñar y automatizar las pruebas de unidad, sistema, integración y aceptación, incluyendo pruebas de reconocimiento, de extremo a extremo, de regresión visual y escenarios de validación de datos, usando las técnicas manual y automatizadas, adicionalmente se quiere reportar al menos 5 incidencias detectadas en la aplicación Vinilos, durante las ocho 6 semanas de pruebas.
+- Agregar pruebas unitarias con cobertura de 80% ignorando compoentes de UI.
+- Agregar pruebas e2e a los funcionalidades principales de listar albumes, artistas y coleccionistas.
+- Agregar validaciones de codigo estatico con Lint y Sonar.
+- Automatizar la ejecución de pruebas para cada PR.
 
+### Duración de la iteración de pruebas
+
+Se definió la duración del plan de pruebas de 3 sprints, la distribución de horas se puede ver en detalle en la sección de distribución de esfuerzo.
+
+### Presupuesto
+
+### TNT (Técnicas, Niveles y Tipos) de pruebas
+
+La estrategia de pruebas que utilizaremos combina pruebas exploratorias y e2e manuales, y pruebas e2e automatizadas con Expresso, en conjunto con pruebas de estres automaticas con monkeys, con una distribución de esfuerzo tipo piramide. A continuación explicamos a detalle las pruebas a implementar, donde podremos ver que hay mucho más esfuerzo en pruebas manuales:
+
+Nivel | Tipo | Técnica | Objetivo
+-- | -- | -- | --
+**Unitarias:** Crear los pipelines para ejecutar pruebas unitarias cada vez que se hace un push al repositorio. | funcionales, caja blanca, enfoque positivo y negativo. | automatizadas | 
+**Sistema:** Ejecutar las pruebas exploratorias, y Reporte de incidencias. | funcionales, no funcionales, caja negra y/o enfoque positivo y negativo | manual y automatizadas | 
+**Integración:** Diseño y ejecución  de pruebas end-2-end para reproducir los flujos principales. | funcionales, no funcionales, caja negra y/o enfoque positivo | manual y automatizadas | 
+**Aceptación:** Diseñar y ejecutar pruebas que permitan establecer que se cumplen los criterios de aceptación de cada HU | funcionales, caja negra y/o enfoque positivo | manual y automatizadas | 
+
+## Escenarios de pruebas
 1. Pruebas E2E automatizadas con Espresso:
 
 - Álbumes: 
