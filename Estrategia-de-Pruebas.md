@@ -83,6 +83,9 @@ Durante los sprint se estaran desarrollando prueban unitarias para el viewmodel 
 En el siguiente archivo de Excel se muestra el resultado de la ejecución de las pruebas del Sprint 1 y las evidencias.
 
 [Pruebas Sprint 1](https://uniandes-my.sharepoint.com/:x:/r/personal/jd_rios2_uniandes_edu_co/Documents/07_mobile/Pruebas%20Vinilos.xlsx?d=wd8c35893ce274a73b4e4ca5fb2c4e2bf&csf=1&web=1&e=qB8Cl4)
+[Pruebas Vinilos.pdf](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/files/13329910/Pruebas.Vinilos.pdf)
+
+
 
 las pruebas end to end se ejecutaron correctamente para los tareas de la entrega
 
