@@ -8,7 +8,7 @@
 * Sprint 3:
 
 ### Descripción
-Aplicación para ver artistas, albunes y coleccionistas.
+Aplicación para ver artistas, álbumes y coleccionistas.
 
 ### Funcionalidades Core
 - Listar Albumes
