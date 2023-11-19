@@ -40,7 +40,7 @@ Temas a tratar: Dar inicio a la septima semana.
 La reunión concluyó a las 7:20 PM 
 
 **Evidencia de la reunión:**
-[Reunion 07_11_2023](https://uniandes-my.sharepoint.com/:v:/g/personal/ia_rojas2_uniandes_edu_co/Edaxo9GscRZFt0LjwaYMyjAB6er4aviurj1VoJXfmaOI_Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=5ZJybR)
+[Reunion 13_11_2023](https://uniandes-my.sharepoint.com/:v:/g/personal/ia_rojas2_uniandes_edu_co/Edaxo9GscRZFt0LjwaYMyjAB6er4aviurj1VoJXfmaOI_Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=5ZJybR)
 
 # Bitacora 7 de Noviembre de 2023
 **Fecha:** 7 de Noviembre de 2023
