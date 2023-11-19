@@ -1,5 +1,4 @@
-# Version bajo prueba
--  [Release 3 - semana 5](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Releases#release-3---semana-5)
+# Version bajo prueba: [Release 3 - semana 5](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Releases#release-3---semana-5)
 
 ## Micro Optimizaciones
 
