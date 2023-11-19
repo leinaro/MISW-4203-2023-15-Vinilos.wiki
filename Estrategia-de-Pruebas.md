@@ -140,8 +140,6 @@ ________
 
 
 
-
-
 # Resultados Sprint 1
 En el siguiente archivo de Excel se muestra el resultado de la ejecución de las pruebas del Sprint 1 y las evidencias.
 
@@ -161,3 +159,12 @@ las pruebas end to end se ejecutaron correctamente para los tareas de la entrega
 video ejecución de pruebas con Espresso
 
 [Pruebas Espresso](https://uniandes-my.sharepoint.com/:v:/g/personal/jd_rios2_uniandes_edu_co/EeMMT_UHEadHs3l3_nmzXKgBr3s62kUkBN4tAUYA0SEyGw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=zqSZtM)
+
+
+# Resultados Sprint 2
+
+
+## Ejecución de pruebas con monkeys.
+[monkeys.webm](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/123895702/dcbbabe1-0b98-410c-91aa-b6585d1762f0)
+
+
