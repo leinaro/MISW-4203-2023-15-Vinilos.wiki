@@ -165,6 +165,22 @@ video ejecución de pruebas con Espresso
 
 
 ## Ejecución de pruebas con monkeys.
+
+Se ejecutaron pruebas empleando "monkey testing" en la aplicación vinilos con una semilla de 10,000. Esta metodología ha permitido la detección proactiva de posibles vulnerabilidades, bugs y cuellos de botella, asegurando una optimización profunda en la aplicación. 
+
+Video de ejecucion de monkeys.
 [monkeys.webm](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/123895702/dcbbabe1-0b98-410c-91aa-b6585d1762f0)
+
+## Ejecución de pruebas con TestLab.
+
+
+## Ejecución de pruebas con Espresso.
+
+
+## Ejecución de pruebas unitarias.
+
+
+
+
 
 
