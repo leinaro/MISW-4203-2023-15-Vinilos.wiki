@@ -44,3 +44,14 @@ Con la arquitectura definida, toda la comunicación entre la vista y la capa de 
 - Cache:
 
 Para que la visualización de datos en la UI se diera más rapido se implemento la estrategia de manejo de cache con room, lo que nos permité obtener los datos más rapido desde la base de datos local mientras se actualizan los datos desde los servicios remotos.
+
+# Version bajo prueba: [Release 4 - semana 6](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Releases#release-4---semana-6)
+
+## Micro Optimizaciones
+
+- Lint 
+
+## Profiler
+
+- CPU (Velocidad de la interfaz, responsividad de la interfaz, ANR): 
+
