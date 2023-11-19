@@ -6,11 +6,13 @@
 Para revisar las micro optimizaciones del proyecto de Vinilos, se analizo el codigo con Lint y adicionalmente se instalo el plugin de SonarLint en Android Studio, para ayudar a mantener las optimizaciones durante el tiempo de desarrollo. 
 
 - Lint 
+
 Al inspeccionar el código con Lint, nos encontramos 19 errores, 117 warnings, 26 weak warnings y 173 typos.
 
 <img width="675" alt="Screenshot 2023-11-17 at 10 46 45 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/dcc459f2-0b03-46d2-94f7-54276e8bacf0">
 
 ## Profiler
+
 Ejecutamos las pruebas e2e y al revisar el profiler vimos que en general la aplicación tiene un buen rendimiento.
 <img width="1646" alt="Screenshot 2023-11-18 at 12 14 52 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/21487586-f3e8-403d-a4cd-1daaa23ae74d">
 
@@ -39,3 +41,7 @@ El uso de bateria se ve relacionado al uso de CPU, en el grafico podemos ver que
 Con la arquitectura definida, toda la comunicación entre la vista y la capa de datos se da a través del uso de coroutines, flows y funciones suspendidas. Desde el ViewModel las peticiones se realizan con el ViewModelScope. Esto nos ayuda a evitar ANRs y bloqueos en el hilo principal. 
  
 <img width="715" alt="Screenshot 2023-11-19 at 8 10 52 AM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/15ab20db-7631-4980-9e22-e462c1d7ab90">
+
+- Cache:
+
+Para que la visualización de datos en la UI se diera más rapido se implemento la estrategia de manejo de cache con room, lo que nos permité obtener los datos más rapido desde la base de datos local mientras se actualizan los datos desde los servicios remotos.
