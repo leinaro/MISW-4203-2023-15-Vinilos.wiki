@@ -133,6 +133,15 @@ Registra y analiza los resultados de las pruebas con monkeys para identificar pr
 
 Durante los sprint se estaran desarrollando prueban unitarias para el viewmodel y el repositorio.
 
+
+________
+Espero que después de ver este video cuando estén trabajando en una estrategia de pruebas de una aplicación móvil, tengan presente las recomendaciones que hice sobre. Uno, fragmentación. Dos, políticas de sistema operativo para la gestión de recursos. Tres, escenarios contextuales. Y cuatro, atributos de calidad.
+________
+
+
+
+
+
 # Resultados Sprint 1
 En el siguiente archivo de Excel se muestra el resultado de la ejecución de las pruebas del Sprint 1 y las evidencias.
 
