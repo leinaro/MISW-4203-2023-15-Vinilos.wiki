@@ -34,7 +34,7 @@ Aplicación para ver artistas, álbumes y coleccionistas.
 ## Contexto de la estrategia de pruebas
 
 ### Objetivos:
-Diseñar y automatizar las pruebas de unidad, sistema, integración y aceptación, incluyendo pruebas de reconocimiento, de extremo a extremo, de regresión visual y escenarios de validación de datos, usando las técnicas manual y automatizadas, adicionalmente se quiere reportar al menos 5 incidencias detectadas en la aplicación Vinilos, durante las ocho 6 semanas de pruebas.
+Diseñar y automatizar las pruebas de unidad, sistema, integración y aceptación, incluyendo pruebas de reconocimiento, de extremo a extremoy escenarios de validación de datos, usando las técnicas manual y automatizadas, adicionalmente se quiere reportar al menos 5 incidencias detectadas en la aplicación Vinilos, durante los 3 sprints.
 - Agregar pruebas unitarias con cobertura de 80% ignorando compoentes de UI.
 - Agregar pruebas e2e a los funcionalidades principales de listar albumes, artistas y coleccionistas.
 - Agregar validaciones de codigo estatico con Lint y Sonar.
