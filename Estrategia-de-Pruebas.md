@@ -173,6 +173,10 @@ Video de ejecucion de monkeys.
 
 ## Ejecución de pruebas con TestLab.
 
+![image](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/123895702/6d8b0188-1e25-49d7-942c-70eea34e1232)
+
+![image](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/123895702/48cb94f6-810f-488a-bcb0-c60ebd8f3755)
+
 
 ## Ejecución de pruebas con Espresso.
 
