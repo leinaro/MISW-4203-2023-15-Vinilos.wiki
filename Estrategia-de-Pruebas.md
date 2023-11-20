@@ -42,7 +42,7 @@ Diseñar y automatizar las pruebas de unidad, sistema, integración y aceptació
 
 ### Duración de la iteración de pruebas
 
-Se definió la duración del plan de pruebas de 3 sprints, la distribución de horas se puede ver en detalle en la sección de distribución de esfuerzo.
+Se definió la duración del plan de pruebas de 3 sprints.
 
 ### Presupuesto
 
@@ -133,11 +133,18 @@ Registra y analiza los resultados de las pruebas con monkeys para identificar pr
 
 Durante los sprint se estaran desarrollando prueban unitarias para el viewmodel y el repositorio.
 
+## Fragmentación de dispositivos
 
-________
-Espero que después de ver este video cuando estén trabajando en una estrategia de pruebas de una aplicación móvil, tengan presente las recomendaciones que hice sobre. Uno, fragmentación. Dos, políticas de sistema operativo para la gestión de recursos. Tres, escenarios contextuales. Y cuatro, atributos de calidad.
-________
+Para la ejecución de pruebas se utilizaron diferentes dispositivos:
 
+Dispositivo | Sistema Operativo
+------------|------------------
+Pixel 3a | Android 14
+S22 Ultra | Android 13
+Xiaomi 10T | Android 12
+Motorola G20 | Android 11
+Pixel 5 | Android 11
+Galaxy Note 9 | Android 10
 
 
 # Resultados Sprint 1
@@ -194,6 +201,11 @@ https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/15082a47-0bf
 
 
 ## Ejecución de pruebas unitarias.
+
+En este Sprint se agregaron pruebas unitarias al viewmodel, y al repositorio hasta el 100% 
+
+<img width="723" alt="Screenshot 2023-11-19 at 9 35 34 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/5f42b59c-31be-4435-83dd-e0f30cea32f5">
+
 
 
 
