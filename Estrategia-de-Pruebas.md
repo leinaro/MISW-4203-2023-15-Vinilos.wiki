@@ -4,8 +4,8 @@
 
 ### Versión
 * Sprint 1: https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Releases#release-2---semana-4
-* Sprint 2:
-* Sprint 3:
+* Sprint 2: https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Releases#release-4---semana-6
+* Sprint 3: Pendiente
 
 ### Descripción
 Aplicación para ver artistas, álbumes y coleccionistas.
