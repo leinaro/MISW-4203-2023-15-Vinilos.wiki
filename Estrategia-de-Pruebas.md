@@ -184,6 +184,14 @@ Clústeres de capturas de pantalla
 
 ## Ejecución de pruebas con Espresso.
 
+Para el sprint 2 se crearon 2 pruebas e2e nuevas y se actualizaron las pruebas existentes para cubrir los escenarios mensionados en el plan de pruebas, Listar álbum, Detalle álbum, Crear álbun, Listar artista, Detalle artista, Listar Coleccionista y Detalle Coleccionista. Estas pruebas incluyen validaciones para algunos de los bugs reportados en el sprint 1, como lo es la valición de campos al crear álbum, mensaje de confirmación al crear álbum exitosamente y los placeholder de las imagenes cuando hay error.
+
+Evidencía de la ejecución de las pruebas:
+
+<img width="1436" alt="Screenshot 2023-11-19 at 8 16 17 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/5e068b8d-4964-4c9a-8369-1b643e2afe31">
+
+https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/15082a47-0bfc-404f-b15f-4fe2cc531b6f
+
 
 ## Ejecución de pruebas unitarias.
 
