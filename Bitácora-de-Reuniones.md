@@ -16,7 +16,7 @@
 
 **Agenda:**
 
-- Planning del Sprint 2
+- Planning del Sprint 3
 
 Desarrollo de la Reunión:
 
@@ -33,7 +33,7 @@ Avance del sprint y hacer release de avances del sprint.
 Fecha: 27 de noviembre de 2023
 Hora: 7:00 p.m.
 Lugar: Slack
-Temas a tratar: Hacer seguimiento al sprint 2.
+Temas a tratar: Hacer seguimiento al sprint 3.
 
 **Cierre de la Reunión:**
 
