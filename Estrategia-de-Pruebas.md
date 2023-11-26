@@ -39,12 +39,22 @@ Diseñar y automatizar las pruebas de unidad, sistema, integración y aceptació
 - Agregar pruebas e2e a los funcionalidades principales de listar albumes, artistas y coleccionistas.
 - Agregar validaciones de codigo estatico con Lint y Sonar.
 - Automatizar la ejecución de pruebas para cada PR.
-
+- Diseñar y ejecutar pruebas de UX, usabilidad y accesibilidad
 ### Duración de la iteración de pruebas
 
 Se definió la duración del plan de pruebas de 3 sprints.
 
 ### Presupuesto
+
+4 desarrolladores con experiencia en desarrollo de aplicaciones mobiles y automatización de pruebas.
+24 horas hombre para el desarrollo de las funcionalidades del sprint 
+12 horas hombre para la automatización de pruebas.
+6 horas hombre para la ejecución de las pruebas.
+
+En promedio la hora de trabajo del desarrollador según el mercado en latinoamérica oscila entre 20 y 25 dolares la hora.
+
+por tanto, se usará un presupuesto de 1100 dolares para el sprint.
+ 
 
 ### TNT (Técnicas, Niveles y Tipos) de pruebas
 
@@ -146,6 +156,11 @@ Motorola G20 | Android 11
 Pixel 5 | Android 11
 Galaxy Note 9 | Android 10
 
+5. pruebas de UX, accesibilidad y usabilidad.
+
+- Se debe ejecutar pruebas manuales con la ayuda de la herramienta **talkbar** 
+- Se deben ejecutar pruebas con la herrmienta **prueba de accesibilidad** 
+- se deben reportar los bugs encontrados con cada herramienta
 
 # Resultados Sprint 1
 En el siguiente archivo de Excel se muestra el resultado de la ejecución de las pruebas del Sprint 1 y las evidencias.
@@ -205,6 +220,8 @@ https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/15082a47-0bf
 En este Sprint se agregaron pruebas unitarias al viewmodel, y al repositorio hasta el 100% 
 
 <img width="723" alt="Screenshot 2023-11-19 at 9 35 34 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/5f42b59c-31be-4435-83dd-e0f30cea32f5">
+
+# Resultados Sprint 3 semana 7
 
 
 
