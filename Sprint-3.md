@@ -1,1 +1,73 @@
-Sprint 3
+
+# Releases:
+
+APK Release 3 Semana 5: [Release 3](https://uniandes-my.sharepoint.com/:u:/g/personal/ia_rojas2_uniandes_edu_co/EZxQtCRE13RAuAy6jtewS3YBTD8EPLJKekciU-dbZKE7xg?e=qJFiWZ)
+
+APK Release 4 Semana 6: [Release 4](https://uniandes-my.sharepoint.com/:u:/g/personal/ia_rojas2_uniandes_edu_co/EWWyJhCLmhFLmVFR3peaiJoBBRgV2sJjwYAMnqT5B_75kw?e=GoXO5L)
+
+# Arquitectura
+
+## Diagrama de clases
+
+![diagrama-de-clases](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/111260034/cf4094d5-b031-4630-88ef-b082afb7d52c)
+
+## Diagrama de components
+
+<img width="847" alt="Screenshot 2023-11-13 at 3 13 44 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/aa2eddfe-8d2a-458b-8940-8e4a278d9a76">
+
+## Diagrama de paquetes
+
+<img width="1094" alt="Screenshot 2023-10-28 at 1 09 07 AM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/c10790dd-15ce-4a7a-8966-3e9ae04f45aa">
+
+## Patrón arquitectónico 
+El proyecto tiene un patron arquitectonico en capas, con 3 capas principales:
+- UI: muestra los datos en la interfaz.
+- Domain: simplifica las interacciones de las capas de UI y Data.
+- Data: contiene la logica del negocio y expone los datos de la aplicación.
+![image](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/6ff95363-4094-426d-af7b-cccd138dd03c)
+
+## Estilos arquitectonico
+- Cliente-Servidor
+
+En la capa de datos estamos utilizando retrofit para consumir los servicios de la API de vinilos.
+
+- Proveedor-Consumidor
+
+Se utiliza para enviar los datos desde el repositorio al viewmodel donde el repositorio es el proveedor y el viewmodel es el consumidor.
+utilizamos flows para emitir los datos. 
+
+- MVVVM
+
+La UI está separado de la capa de datos a traves del viewmodel que es quien consume los datos del repositorio.
+La ui se actualiza cuando el estado de los datos en el viewmodel cambia. 
+
+- Repositorio
+
+Es una fachada que encapsula logica de negocio, llamados a la API y almacenamiento local con Room. 
+
+- DAO
+
+Utilizamos DAOs para abstraer el acceso a la base de datos local, se agregaron los métodos para realizar las operaciones del CRUD.
+
+- Adaptador de servicio
+Retrofit encapsula toda la lógica para consumir los endpoints del API y mappear la respuesta a DTOs.
+
+Adicionalmente estamos usando los patrones MVVM para manejar los datos en la interfaz y Repository para mapear los datos desde los diferentes origenes de datos.
+
+
+# Estrategia de Pruebas
+[Estrategia de pruebas](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Estrategia-de-Pruebas#resultados-sprint-2)
+
+# Retrospectiva Sprint 2
+
+[url miro Sprint 2](https://miro.com/app/board/uXjVNM01q6I=/)
+
+<img width="862" alt="Screenshot 2023-11-21 at 9 31 34 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/1ff70a1e-28b4-40ba-87e3-f322f736a75f">
+
+## Compromisos y Acciones
+
+<img width="809" alt="Screenshot 2023-11-21 at 9 37 39 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/7f31d7a5-0d8d-4ade-a7d8-c031e144cf3c">
+
+
+
+
