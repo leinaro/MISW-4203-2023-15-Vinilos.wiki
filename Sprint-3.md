@@ -1,9 +1,9 @@
 
 # Releases:
 
-APK Release 5 Semana 7: [Release 5](Z)
+APK Release 5 Semana 7: [Release 5](https://uniandes-my.sharepoint.com/:u:/g/personal/ia_rojas2_uniandes_edu_co/EQzEEkPbMn5Ih-b5R-tfhe4Bl86uUe6ZlKLvP3UvsmvEPQ?e=Uw1J96)
 
-APK Release 6 Semana 8: [Release 6]()
+APK Release 6 Semana 8: in progress
 
 # Arquitectura
 
