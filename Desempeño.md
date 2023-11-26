@@ -78,7 +78,7 @@ Durante la ejecución de las pruebas pudimos observar que el uso de bateria se m
 
 <img width="1240" alt="Screenshot 2023-11-19 at 9 59 59 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/49e33a9b-b6d1-4ef4-a00a-1340c9597974">
 
-# Version bajo prueba: **in progress** [Release 5 - semana 7]()
+# Version bajo prueba: **in progress** [Release 5 - semana 7](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/releases/tag/semana-7)
 
 Todas las peticiones que vienen desde la vista utilizan **corrutinas** y se ejecutan en el scope del ViewModel, lo que lo separa del thread de la vista principal.
 esto evita que los errores en la petición se vean reflejados en la UI directamente.
