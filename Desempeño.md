@@ -80,6 +80,17 @@ Durante la ejecución de las pruebas pudimos observar que el uso de bateria se m
 
 # Version bajo prueba: **in progress** [Release 5 - semana 7]()
 
+Todas las peticiones que vienen desde la vista utilizan corrutinas y se ejecutan en el scope del ViewModel, lo que lo separa del thread de la vista principal.
+esto evita que los errores en la petición se vean reflejados en la UI directamente.
+
+![image](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/123895702/6650d121-ba73-44d0-ae8f-aab4e348418f)
+
+Adicionalmente, en el repositorio las peticiones al API y las peticiones a la base de datos local utilizan flows que se ejecutan en hilos diferentes.
+
+![image](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/123895702/aa587a5d-8215-43cb-a8ed-d47cb9e2ce64)
+
+finalmente en cada una de las capas se utilizan las tácticas exception detection y exception Handling para detectar y enmascarar los mensajes de error.
+
 ## Micro Optimizaciones
 
 - Lint 
