@@ -78,4 +78,45 @@ Durante la ejecución de las pruebas pudimos observar que el uso de bateria se m
 
 <img width="1240" alt="Screenshot 2023-11-19 at 9 59 59 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/49e33a9b-b6d1-4ef4-a00a-1340c9597974">
 
+# Version bajo prueba: **in progress** [Release 5 - semana 7]()
+
+## Micro Optimizaciones
+
+- Lint 
+
+Solucionamos los errores y warnings relacionados a imports que no se usan y variables no usadas, entre otros. Dejandonos con 28 warnings y 215 typos.
+ 
+<img width="750" alt="Screenshot 2023-11-19 at 9 53 08 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/e2b690dc-a828-4606-a008-4185e38da0a6">
+
+## Profiler
+
+https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/8b49ec23-7786-4ccb-89d0-db1be2127fd1
+
+- CPU (Velocidad de la interfaz, responsividad de la interfaz, ANR): 
+
+La respuesta de la cpu se mantuvo en milisegundos, no se presentaron ANRs, el uso de CPU se mantuvo bajo el limite indicado todo el tiempo.
+
+<img width="964" alt="Screenshot 2023-11-19 at 9 58 26 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/a18e0cc6-e430-46f4-b341-7bfff706a41d">
+
+  - Evidencia buenas prácticas para evitar ANRs:
+
+
+
+
+
+
+ 
+- Memoria (memory leaks, memory bloats, recoleccion excesiva de garbage collector): 
+
+Durante la ejecución de las pruebas no se observaron memory leaks ni memory bloats y el garbage collector se ejecuto solo cuando se dieron cambios de pantalla y cuando la aplicación se cerraba para iniciar un nuevo tests.
+
+<img width="785" alt="Screenshot 2023-11-19 at 9 59 24 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/781bc77f-f567-4b13-ab94-2ed6e7b1d274">
+
+
+- Bateria (uso inhadecuado de apis y componentes):
+
+Durante la ejecución de las pruebas pudimos observar que el uso de bateria se mantuvo entre light y none.
+
+<img width="1240" alt="Screenshot 2023-11-19 at 9 59 59 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/49e33a9b-b6d1-4ef4-a00a-1340c9597974">
+
 
