@@ -2,9 +2,9 @@
 
 PUH | Inception | Sprint 1 | Sprint 2 | Sprint 3
 -- | -- | -- | -- | --
-Remanente Ideal | 190 | 130 | 70 | 0
-Esfuerzo restante | 169 | 95 | 32 | 0
-Completadas | 21 | 74 | 63 | 0
+Remanente Ideal | 190 | 130 | 70 |38
+Esfuerzo restante | 169 | 95 | 32 | 11
+Completadas | 21 | 74 | 63 | 27
 
 
 
@@ -12,8 +12,8 @@ Completadas | 21 | 74 | 63 | 0
 
 PUH | Inception | Sprint 1 | Sprint 2 | Sprint 3
 -- | -- | -- | -- | --
-Compromiso | 21 | 63 | 63 | 63
-Completado | 21 | 74 | 63 | 0
+Compromiso | 21 | 63 | 63 | 38
+Completado | 21 | 74 | 63 | 27
 
 
 # Entregas
@@ -53,8 +53,13 @@ La velocidad del equipo se estimo en promedio en 63 PHU por sprint, en el sprint
 En progreso.
 
 ### Burndown chart
+En progreso.
+
+<img width="819" alt="Screenshot 2023-11-26 at 11 17 35 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/395210b2-240e-4650-8c46-f4ec1e32351a">
+
 
 ### Velocidad del equipo
 En progreso.
 
+<img width="814" alt="Screenshot 2023-11-26 at 11 19 29 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/a8aa6450-0e5e-479f-8ade-89ea8fc17ef7">
 
