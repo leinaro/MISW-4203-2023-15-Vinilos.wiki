@@ -70,4 +70,6 @@ Adicionalmente estamos usando los patrones MVVM para manejar los datos en la int
 
 
 
+# Desempeño
 
+[Desempeño Sprint 3](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Desempe%C3%B1o#version-bajo-prueba-in-progress-release-5---semana-7)
