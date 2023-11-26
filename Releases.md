@@ -1,7 +1,15 @@
+# Release 5 - Semana 7
+Este release contiene la entrega del Sprint 3, puede consultar los tickets incluidos en el release en el board de trabajo marcados con Semana 7:
+
+- Sprint 3: [board sprint 3](https://github.com/users/leinaro/projects/6/views/7?filterQuery=milestone%3A%22Sprint+3%22+release%3A%22Semana+7%22)
+- APK: [Release 5](https://uniandes-my.sharepoint.com/:u:/g/personal/ia_rojas2_uniandes_edu_co/EQzEEkPbMn5Ih-b5R-tfhe4Bl86uUe6ZlKLvP3UvsmvEPQ?e=Uw1J96)
+
+
+
 # Release 4 - Semana 6
 Este release contiene la entrega del Sprint 2, puede consultar los tickets incluidos en el release en el board de trabajo marcados con Semana 6:
 
-- Sprint 4: [board sprint 2](https://github.com/users/leinaro/projects/6/views/5?filterQuery=milestone%3A%22Sprint+1%22+release%3A%22Semana+6%22)
+- Sprint 2: [board sprint 2](https://github.com/users/leinaro/projects/6/views/5?filterQuery=milestone%3A%22Sprint+1%22+release%3A%22Semana+6%22)
 - APK: [Release 4](https://uniandes-my.sharepoint.com/:u:/g/personal/ia_rojas2_uniandes_edu_co/EWWyJhCLmhFLmVFR3peaiJoBBRgV2sJjwYAMnqT5B_75kw?e=GoXO5L)
 
 # Release 3 - Semana 5
