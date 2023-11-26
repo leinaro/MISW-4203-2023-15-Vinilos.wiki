@@ -2,6 +2,10 @@
 
 ## Pruebas manuales
 
+Se ejecutaron pruebas manuales utilizando talkbar para navegar todas las pantallas de la app.
+
+https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/ee5e3462-d238-45a9-9f27-817894b96817
+
 ## Pruebas con herramienta de análisis
 
 Utilizamos la herramienta de análisis [Prueba de accesibilidad](https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.auditor&hl=es-419).
@@ -12,6 +16,12 @@ La herramienta de accesibilidad nos genero un reporte con pantallazos de la app 
 https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/79ab18ad-929b-4812-8135-cdc7537b4d82
 
 ### Errores
+
+Se reportaron los siguientes errores durante las ejecución de pruebas manuales con talkbar y con la aplicación de test de accesibilidad.
+
+- No hay opción para salir del dialogo de información.
+
+- Los números de telefono se leen como un número largo en vez de leerse como un número de telefono.
 
 - Unexposed text
 
