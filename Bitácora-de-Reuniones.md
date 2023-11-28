@@ -1,3 +1,41 @@
+# Bitacora 27 de Noviembre de 2023
+**Fecha:** 27 de Noviembre de 2023
+
+**Hora: **07:00 p.m. - 08:00 p.m.
+
+**Lugar:** Slack
+
+**Asistentes:**
+
+|participante|correo|
+|-|-|
+ |Andres Soler| (a.solerf@uniandes.edu.co)|
+ |Dario Rios| (jd.rios2@uniandes.edu.co)|
+ |Emmanuel Rodriguez| (e.rodriguezz@uniandes.edu.co)|
+ |Ines Rojas| (ia.rojas2@uniandes.edu.co)|
+
+**Agenda:**
+
+- Seguimiento sprint
+
+Desarrollo de la Reunión:
+
+Se actualizo el board con las tareas pendientes de la semana.
+
+**Decisiones Tomadas:**
+release el domingo  1 Diciembre.
+
+**Tareas Pendientes:**
+Finalizar el sprint y hacer release de avances del sprint.
+
+**Cierre de la Reunión:**
+
+La reunión concluyó a las 7:30 PM 
+
+**Evidencia de la reunión:**
+[Reunion 27_11_2023](https://uniandes-my.sharepoint.com/:v:/g/personal/ia_rojas2_uniandes_edu_co/ESfTxf75g3VPjAFC1XXApA4Bod2rM_Jzi1Daf1Q_m1emYg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=Dh8wYm)
+
+
 # Bitacora 20 de Noviembre de 2023
 **Fecha:** 20 de Noviembre de 2023
 
