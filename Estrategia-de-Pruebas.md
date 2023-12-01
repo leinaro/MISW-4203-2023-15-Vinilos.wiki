@@ -221,7 +221,16 @@ En este Sprint se agregaron pruebas unitarias al viewmodel, y al repositorio has
 
 <img width="723" alt="Screenshot 2023-11-19 at 9 35 34 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/5f42b59c-31be-4435-83dd-e0f30cea32f5">
 
-# Resultados Sprint 3 semana 7
+# Resultados Sprint 3 
+
+## Ejecución de pruebas con monkeys.
+
+## Ejecución de pruebas con TestLab.
+
+## Ejecución de pruebas con Espresso.
+
+## Ejecución de pruebas unitarias.
+
 
 
 
