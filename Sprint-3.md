@@ -91,6 +91,15 @@ se crearon automáticamente los a archivos de Strings para diferentes idiomas y 
 
 
 se hicieron pruebas en la aplicacion con diferentes idiomas.
+ruso
+![image](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/123895702/7a58a927-28f4-4c62-8346-248a0d93da51)
+
+![image](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/123895702/743e6b61-2393-4153-9cf6-472a8dc0eaa8)
+
+Arabe
+![image](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/123895702/ed8d227d-6273-40fa-8e50-392a4e224945)
+
+![image](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/123895702/b8477377-36b0-4f4c-961a-450449610560)
 
 
 
