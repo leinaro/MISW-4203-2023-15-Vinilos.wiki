@@ -90,5 +90,7 @@ se crearon automáticamente los a archivos de Strings para diferentes idiomas y 
 ![ruso](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/123895702/812a8908-53f7-4e21-929b-51fa68822f9a)
 
 
+se hicieron pruebas en la aplicacion con diferentes idiomas.
+
 
 
