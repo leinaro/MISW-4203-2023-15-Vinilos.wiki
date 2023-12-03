@@ -3,8 +3,8 @@
 PUH | Inception | Sprint 1 | Sprint 2 | Sprint 3
 -- | -- | -- | -- | --
 Remanente Ideal | 190 | 130 | 70 |38
-Esfuerzo restante | 169 | 95 | 32 | 11
-Completadas | 21 | 74 | 63 | 27
+Esfuerzo restante | 169 | 95 | 32 | 0
+Completadas | 21 | 74 | 63 | 38
 
 
 
@@ -13,7 +13,7 @@ Completadas | 21 | 74 | 63 | 27
 PUH | Inception | Sprint 1 | Sprint 2 | Sprint 3
 -- | -- | -- | -- | --
 Compromiso | 21 | 63 | 63 | 38
-Completado | 21 | 74 | 63 | 27
+Completado | 21 | 74 | 63 | 38
 
 
 # Entregas
@@ -50,16 +50,19 @@ La velocidad del equipo se estimo en promedio en 63 PHU por sprint, en el sprint
 
 
 ## Sprint 3
-En progreso.
 
 ### Burndown chart
-En progreso.
 
-<img width="819" alt="Screenshot 2023-11-26 at 11 17 35 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/395210b2-240e-4650-8c46-f4ec1e32351a">
+El equipo ya completo todas las tareas planeas del sprint y con algunos puntos extras.
+
+<img width="821" alt="Screenshot 2023-12-03 at 4 34 29 AM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/9ffbf0ec-b865-4c12-89ff-498d202d65cb">
+
 
 
 ### Velocidad del equipo
-En progreso.
 
-<img width="814" alt="Screenshot 2023-11-26 at 11 19 29 PM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/a8aa6450-0e5e-479f-8ade-89ea8fc17ef7">
+La velocidad del equipo se estimo en promedio en 63 PHU por sprint, en el sprint 3 el equipo entrego 38 PHU lo que la velocidad del equipo queda en 56 PHU por sprint.
+
+
+<img width="820" alt="Screenshot 2023-12-03 at 4 34 18 AM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/b8f73588-8355-4956-ba98-8d5e84ee16a0">
 
