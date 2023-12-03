@@ -164,6 +164,8 @@ La respuesta de la cpu se mantuvo en milisegundos, no se presentaron ANRs, el us
 
   - Evidencia buenas prácticas para evitar ANRs:
 
+Se evidencia el uso de corrutinas y flows, que se ejecutan en hilos diferentes de la vista principal.
+
 - Memoria (memory leaks, memory bloats, recoleccion excesiva de garbage collector): 
 
 Durante la ejecución de las pruebas no se observaron memory leaks ni memory bloats y el garbage collector se ejecuto solo cuando se dieron cambios de pantalla y cuando la aplicación se cerraba para iniciar un nuevo tests.
