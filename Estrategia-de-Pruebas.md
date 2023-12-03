@@ -233,17 +233,36 @@ Video de ejecucion de monkeys.[monkeys semana 8.webm](https://github.com/leinaro
 
 Se llevó a cabo un set de pruebas en Teslab de Firebase utilizando tres dispositivos distintos, y los resultados fueron satisfactorios. se puede ver en las capturas que se probaron las funcionalidades y rendimiento, la herramienta no reportó ninguna incidencia significativa.
 
-![image]()
+<img width="1233" alt="Screenshot 2023-12-03 at 3 05 36 AM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/ab9dc905-76a8-48d8-a140-321c9e620a28">
 
-Clústeres de capturas de pantalla
+Problemas de la prueba 
+<img width="1184" alt="Screenshot 2023-12-03 at 3 09 43 AM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/bb7ed0e7-c2cf-4ecc-9edd-a66311af8e6c">
 
-![image]()
+Grafico de ratreo
+
+![grafico de ratreo](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/93b598d6-3930-4690-86dc-ff31bd55e90f)
+
+Desempeño
+
+<img width="1241" alt="Screenshot 2023-12-03 at 3 13 18 AM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/3ef7b89b-d732-4992-b5fd-c5d7b910e12c">
 
 
 ## Ejecución de pruebas con Espresso.
 
+Para el sprint 3 se actualizaron las pruebas para funcionar con los cambios de internacionalizacion y se actualizaron los flujos de pruebas e2e para validar que se agregar album a artista. 
+
+Evidencía de la ejecución de las pruebas:
+
+
+[espreso 8.webm](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/116a5785-1d31-45e3-aebe-cbda7671e27e)
+
+
 ## Ejecución de pruebas unitarias.
 
+En este Sprint se agregaron más pruebas unitarias para intentar subir la cobertura del codigo. Se alcanzo una cobertura de codigo de 42% 
+<img width="560" alt="Screenshot 2023-12-03 at 3 32 59 AM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/47e2419c-d46e-4139-8e8f-6f0975b03865">
+
+<img width="300" alt="Screenshot 2023-12-03 at 3 33 26 AM" src="https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/44a7064c-cc8e-4114-930c-6f4fdcf8dcf0">
 
 
 
