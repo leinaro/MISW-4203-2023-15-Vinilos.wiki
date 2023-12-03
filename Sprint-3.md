@@ -55,8 +55,8 @@ Retrofit encapsula toda la lógica para consumir los endpoints del API y mappear
 Adicionalmente estamos usando los patrones MVVM para manejar los datos en la interfaz y Repository para mapear los datos desde los diferentes origenes de datos.
 
 
-# Estrategia de Pruebas
-[Estrategia de pruebas](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Estrategia-de-Pruebas#resultados-sprint-2)
+# Estrategia de Pruebas Sprint 3
+[Estrategia de pruebas Sprint 3](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/wiki/Estrategia-de-Pruebas#resultados-sprint-3)
 
 # Retrospectiva Sprint 2
 
