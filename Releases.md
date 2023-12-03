@@ -1,3 +1,11 @@
+# Release 6 - Semana 8
+Este release contiene la entrega final del Sprint 3:
+
+- Sprint 3: [board sprint 3](https://github.com/users/leinaro/projects/6/views/7)
+- APK: [Release 6](https://uniandes-my.sharepoint.com/:u:/g/personal/ia_rojas2_uniandes_edu_co/EYGvHyhuBLBLtk8E_-RiYEYBfslI-WVEowoXFuLlBFbrKg?e=D9qUwM)
+
+
+
 # Release 5 - Semana 7
 Este release contiene la entrega del Sprint 3, puede consultar los tickets incluidos en el release en el board de trabajo marcados con Semana 7:
 
