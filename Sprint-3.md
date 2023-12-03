@@ -5,8 +5,6 @@ APK Release 5 Semana 7: [Release 5](https://uniandes-my.sharepoint.com/:u:/g/per
 
 APK Release 6 Semana 8: [Release 6](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/releases/tag/semana-8)
 
-https://uniandes-my.sharepoint.com/:u:/g/personal/ia_rojas2_uniandes_edu_co/EYGvHyhuBLBLtk8E_-RiYEYBfslI-WVEowoXFuLlBFbrKg?e=D9qUwM
-
 # Arquitectura
 
 ## Diagrama de clases
