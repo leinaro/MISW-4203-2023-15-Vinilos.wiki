@@ -225,7 +225,20 @@ En este Sprint se agregaron pruebas unitarias al viewmodel, y al repositorio has
 
 ## Ejecución de pruebas con monkeys.
 
+Se ejecutaron pruebas empleando "monkey testing" en la aplicación vinilos con una semilla de 10,000. Esta metodología ha permitido la detección proactiva de posibles vulnerabilidades, bugs y cuellos de botella, asegurando una optimización profunda en la aplicación.
+
+Video de ejecucion de monkeys.[monkeys semana 8.webm](https://github.com/leinaro/MISW-4203-2023-15-Vinilos/assets/8811999/10e132a2-c559-4922-86e8-9e232178db61)
+
 ## Ejecución de pruebas con TestLab.
+
+Se llevó a cabo un set de pruebas en Teslab de Firebase utilizando tres dispositivos distintos, y los resultados fueron satisfactorios. se puede ver en las capturas que se probaron las funcionalidades y rendimiento, la herramienta no reportó ninguna incidencia significativa.
+
+![image]()
+
+Clústeres de capturas de pantalla
+
+![image]()
+
 
 ## Ejecución de pruebas con Espresso.
 
